@@ -1,13 +1,11 @@
 # PromptDC for Chrome
 
-Version 5.5.0 was released on 2026-12-27.
+Version 5.5.1 was released on 2026-12-27.
 
-## What's new in 5.5.0
+## What's new in 5.5.1
 
-- Rewriting a Gmail draft keeps your signature and quoted messages.
-- Only the text you selected changes, even in longer rewrites.
-- The toolbar stays in place when the window changes size.
-- The Code profile opens as read-only. Click the pencil to edit it.
+- You can share which features you use without sharing your text.
+- Turn “Share usage analytics” on or off for your whole account in desktop Settings or on your account page at promptdc.com.
 
 **Select any text on the web and improve it in one click. Fix grammar, summarize articles, explain passages, write emails, sharpen posts, and turn vague requests into implementation-ready coding prompts.**
 

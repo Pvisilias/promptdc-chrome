@@ -2,14 +2,12 @@
 
 PromptDC for Chrome is an optional browser addition to PromptDC for Desktop, the universal AI writing assistant and enhancer for macOS and Windows. Pick or create a profile with your rewrite instructions to fix grammar, draft emails and replies, translate selected messages via an Action or custom profile, summarize, or change tone; Code is one profile for coding prompts.
 
-Version 5.5.0 was released on 2026-12-27.
+Version 5.5.1 was released on 2026-12-27.
 
-What's new in 5.5.0
+What's new in 5.5.1
 
-- Rewriting a Gmail draft keeps your signature and quoted messages.
-- Only the text you selected changes, even in longer rewrites.
-- The toolbar stays in place when the window changes size.
-- The Code profile opens as read-only. Click the pencil to edit it.
+- You can share which features you use without sharing your text.
+- Turn “Share usage analytics” on or off for your whole account in desktop Settings or on your account page at promptdc.com.
 
 PromptDC (Chrome Web Store name: "PromptDC: AI Prompt & Writing Assistant") is an MV3 Chrome extension. This repository has a side panel and injected in-page UI. It does not configure an action popup (`action.default_popup`) or an options page (`options_ui`/`options_page`). Clicking the extension action opens the side panel.
 
