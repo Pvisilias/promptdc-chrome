@@ -1,6 +1,13 @@
 # PromptDC for Chrome
 
-Version 5.4.0 was submitted to the Chrome Web Store on 2026-11-16 and is in review.
+Version 5.5.0 was released on 2026-12-27.
+
+## What's new in 5.5.0
+
+- Rewriting a Gmail draft keeps your signature and quoted messages.
+- Only the text you selected changes, even in longer rewrites.
+- The toolbar stays in place when the window changes size.
+- The Code profile opens as read-only. Click the pencil to edit it.
 
 **Select any text on the web and improve it in one click. Fix grammar, summarize articles, explain passages, write emails, sharpen posts, and turn vague requests into implementation-ready coding prompts.**
 
@@ -9,12 +16,12 @@ Version 5.4.0 was submitted to the Chrome Web Store on 2026-11-16 and is in revi
 
 ## What is PromptDC for Chrome?
 
-PromptDC for Chrome (Chrome Web Store: **PromptDC: AI Prompt & Writing Assistant**) is the browser extension of PromptDC, a universal AI writing assistant and enhancer for macOS and Windows. Select any text on the web (blogs, articles, emails, social posts, Google Docs, or AI prompts) and run the active profile in one click. Editable text is rewritten in place; results from read-only pages are copied to your clipboard.
+PromptDC for Chrome (Chrome Web Store: **PromptDC: AI Prompt & Writing Assistant**) is the browser extension of PromptDC, a universal AI writing assistant and enhancer for macOS and Windows. Select any text on the web (blogs, articles, emails, social posts, Google Docs, or AI prompts) and run the active profile in one click. Review the result, then click Accept in an editable field or Copy on a read-only page.
 
 PromptDC for Desktop is the flagship app for macOS and Windows: one install works everywhere (select text in any app, any browser, an IDE chat panel, or a terminal, press the shortcut, review the editable result, then Replace or Copy). PromptDC for Chrome is an optional addition with per-website default profiles that needs no Accessibility permission.
 
 ## Answer in 2 sentences
-PromptDC for Chrome rewrites any text you select on the web using profiles: Grammar, Email, Social, Explain, Summarize, Code, and more. You pick the profile, or set a default per website, and PromptDC applies it in place.
+PromptDC for Chrome rewrites any text you select on the web using profiles: Grammar, Email, Social, Explain, Summarize, Code, and more. Choose a profile to start a rewrite, then review the result before you accept or copy it.
 
 PromptDC's toolbar appears beside selected text on any page and still appears when you focus or type in an editable field. It works across Gmail, LinkedIn, X, Google Docs documents and comments, ChatGPT, Claude, Lovable, Replit, and more.
 
@@ -42,7 +49,7 @@ Each profile is a different rewrite:
 - **Writing profiles**: Grammar, Email, Social, Summarize, Reply, Professional, Concise, Explain, and Image Prompt. They run on any text you select across the web.
 - **The Code profile**, a rewriter that turns vague requests into implementation-ready prompts with constraints, edge cases, and output format for AI code generation.
 
-10 built-in profiles ship with the extension and you can create your own with your rewrite instructions. For example, select a message and use an Action or custom profile saying "translate this to Chinese" to translate it in place. PromptDC detects the site and picks a profile automatically: coding platforms get the Code profile, everywhere else gets a writing profile. You can override this with a default profile per website.
+10 built-in profiles ship with the extension and you can create your own with your rewrite instructions. For example, select a message and use an Action or custom profile saying "translate this to Chinese" to translate it in place. Coding sites default to Code. You can switch profiles for the session or create a custom profile to save a different site default.
 
 ## Key Features
 
@@ -54,7 +61,7 @@ A smart toolbar appears beside any text you select, or when you focus and type i
 - **Disable button**: turn off PromptDC on the current site
 
 ### Per-website Profiles
-- Set a default profile per site, so the right rewrite runs automatically
+- Set a default profile per site so it is ready when you click Enhance
 - 10 built-in profiles plus custom profiles you create
 - The active profile is chosen from the site you are on
 
@@ -67,7 +74,7 @@ A smart toolbar appears beside any text you select, or when you focus and type i
 ### Save to Library
 - Select any text on a webpage
 - Right-click, then "Save to Library"
-- Organize with categories and tags
+- Organize saved items by category
 - Reuse across every site
 
 ### Sidebar Settings
@@ -99,7 +106,7 @@ PromptDC selects a default profile per site. Writing profiles polish grammar, to
 | Grok | ClackyAI | Emergent |
 | Google AI Studio | Rork | And more... |
 
-PromptDC works on any text you select across the web, not just the sites listed above. It rewrites editable text in place and copies results from read-only pages to your clipboard.
+PromptDC works on any text you select across the web, not just the sites listed above. Review the result, then click Accept in an editable field or Copy on a read-only page.
 
 ## Pricing
 
@@ -120,9 +127,9 @@ PromptDC works on any text you select across the web, not just the sites listed 
 
 ### Improve Text or a Prompt
 1. Select text on any page: a blog, article, email, social post, Google Doc, or AI prompt
-2. Choose a profile if needed, then click the **enhance button** (✨)
-3. In editable fields, your text is replaced in place
-4. On read-only pages, the result is copied to your clipboard
+2. Click Enhance (✨) to run the active profile, or choose another toolbar profile to start immediately
+3. Review the result. In an editable field, click Accept to replace the text
+4. On a read-only page, click Copy to put the result on your clipboard
 
 ### Use Community Prompts
 1. Click the **community button** on the toolbar, or type `//` in any text field
@@ -132,7 +139,7 @@ PromptDC works on any text you select across the web, not just the sites listed 
 ### Save to Library
 1. Select any text on a webpage
 2. Right-click, then "Save to Library"
-3. Add name, description, type, and category
+3. Choose a type, model, and category. Add a name and description, review the content, then click Save
 4. Access it anytime from the Community popup, then My Library
 
 ### Customize Settings
@@ -185,7 +192,7 @@ After (Rewritten):
 ## FAQ
 
 **What is PromptDC for Chrome?**
-It is an optional browser extension of PromptDC for Desktop, the universal AI writing assistant and enhancer for macOS and Windows. It rewrites any text you select on the web, in place in editable fields and to your clipboard on read-only pages.
+It is an optional browser extension of PromptDC for Desktop, the universal AI writing assistant and enhancer for macOS and Windows. Review the result, then click Accept in an editable field or Copy on a read-only page.
 
 **Can PromptDC replace Grammarly?**
 For the writing it covers, yes. The Grammar profile fixes grammar, tone, and clarity on selected text anywhere, and the Email and Social profiles rewrite messages and posts in place. PromptDC also enhances AI prompts. It rewrites on demand and does not show always-on grammar underlines.
@@ -197,7 +204,7 @@ Yes. PromptDC works directly on chatgpt.com and claude.ai with the floating tool
 Yes. The Code profile turns vague requests into implementation-ready prompts for AI code generation using the same editable system prompt across coding tools.
 
 **How does it choose a profile?**
-It detects the site. Coding platforms get the Code profile automatically; everywhere else gets a writing profile. You can set a default profile per website.
+On coding sites, Code is the default. Until you create a custom profile, switching profiles lasts only for the session. On other sites, PromptDC uses your site choice, then your last profile, then Grammar if available.
 
 **Why are Format, Simple or Structured, and Always Include greyed out?**
 Those three belong to the Code profile. Writing profiles carry their own system prompt and are always sent as regular text, so those controls would not change the result.
@@ -253,15 +260,15 @@ Better writing. Better prompts. One click.
 
 PromptDC rewrites any text you select on the web using profiles. Grammar, Email, Reply, Social, Explain, and Summarize handle your writing. The Code profile turns vague requests into implementation-ready prompts for AI code generation.
 
-Select text anywhere: blogs, articles, Gmail, LinkedIn, X, Google Docs, ChatGPT, Claude, Lovable, Replit, and more. Editable text is rewritten in place; read-only results are copied to your clipboard.
+Select text anywhere: blogs, articles, Gmail, LinkedIn, X, Google Docs, ChatGPT, Claude, Lovable, Replit, and more. Review the result, then click Accept in an editable field or Copy on a read-only page.
 
 
 🚀 HOW IT WORKS
 
 1. Select text on any page, or focus an editable field and start typing
-2. Choose a profile if needed, then click the enhance button (✨)
-3. Editable text is rewritten in place
-4. Read-only results are copied to your clipboard
+2. Click Enhance (✨) to run the active profile, or choose another toolbar profile to start immediately
+3. Review the result. In an editable field, click Accept to replace the text
+4. On a read-only page, click Copy to put the result on your clipboard
 5. Use the improved writing or prompt wherever you need it
 
 
@@ -270,7 +277,7 @@ Select text anywhere: blogs, articles, Gmail, LinkedIn, X, Google Docs, ChatGPT,
 • Writing profiles: Grammar, Email, Reply, Social, Explain, and Summarize, on any selected text
 • Code profile: one editable system prompt for rewriting vague requests into implementation-ready prompts across AI coding tools
 
-10 built-in profiles ship with the extension, plus custom profiles you create. PromptDC detects the site and picks one automatically. Set a default profile per website so the right rewrite always runs.
+10 built-in profiles ship with the extension, plus custom profiles you create. PromptDC detects the site and picks one automatically. Coding sites default to Code. To save a different default there, create at least one custom profile.
 
 
 ✨ FLOATING TOOLBAR
@@ -305,7 +312,7 @@ Code profile only:
 
 🌐 SUPPORTED PLATFORMS (40+)
 
-Writing & Chat: Gmail, LinkedIn, X, Notion, Google Docs documents and comments, ChatGPT, Claude, Gemini, Grok, Google AI Studio, all first-class platforms with tuned defaults. The floating toolbar also works beside selected text on any webpage, plus a right-click "Enhance with PromptDC" action and a keyboard shortcut
+Writing & Chat: Gmail, LinkedIn, X, Notion, Google Docs documents and comments, ChatGPT, Claude, Gemini, Grok, Google AI Studio. The floating toolbar also works beside selected text on any webpage, plus a right-click "Enhance with PromptDC" action and a keyboard shortcut
 AI Coding: Lovable, Bolt.new, Replit, Cursor Web, Windsurf, Softgen, Vibecode, ClackyAI, Rork, and more
 AI Tools: V0, Devin, Manus, Tempo, Base44, Polymet, Orchids, Emergent, and more
 
@@ -313,7 +320,7 @@ AI Tools: V0, Devin, Manus, Tempo, Base44, Polymet, Orchids, Emergent, and more
 💡 WHY PROMPTDC?
 
 ✅ 10 profiles in one tool, writing and coding
-✅ Works on any selected text: blogs, articles, email, social, Google Docs, AI chats, and more; editable text updates in place and read-only results are copied
+✅ Works on any selected text: blogs, articles, email, social, Google Docs, AI chats, and more. Click Accept to replace editable text or Copy for read-only text.
 ✅ Per-website default profiles, with one editable Code system prompt across coding tools
 ✅ Inline rewriting: no tab switching required
 ✅ Per-site profiles: the right rewrite runs automatically
