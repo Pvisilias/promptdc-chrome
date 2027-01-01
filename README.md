@@ -1,8 +1,14 @@
 # PromptDC for Chrome
 
-Version 5.5.1 was released on 2026-12-27.
+Version 5.5.3 is available in the [Chrome Web Store](https://chromewebstore.google.com/detail/dandneiidpgdhdadiogkcikebchholpp).
+
+## What's new in 5.5.2
+
+Closing the popup cancels the rewrite. If Replace fails, PromptDC copies the result to your clipboard.
 
 ## What's new in 5.5.1
+
+Version 5.5.1 was released on 2026-12-27.
 
 - You can share which features you use without sharing your text.
 - Turn “Share usage analytics” on or off for your whole account in desktop Settings or on your account page at promptdc.com.
